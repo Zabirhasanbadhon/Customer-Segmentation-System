@@ -1,1 +1,1 @@
-When you will train models Three models will come in this folder.
+When user will train models Three models will come in this folder.
