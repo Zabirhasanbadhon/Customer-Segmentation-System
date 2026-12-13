@@ -1,0 +1,36 @@
+2026-12-10 21:09:20,117 Error
+Traceback (most recent call last):
+  File "c:\Users\ZaBir HaSan\Desktop\Customer Segmentation System\main.py", line 111, in __init__
+    self.bundle = joblib.load(path)
+                  ^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZaBir HaSan\Python 3.12.10\Lib\site-packages\joblib\numpy_pickle.py", line 741, in load
+    with open(filename, "rb") as f:
+         ^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ZaBir HaSan\\Desktop\\Customer Segmentation System\\models\\K-Means_20261210_210722_250507.joblib'
+2026-12-13 14:12:41,317 Error
+Traceback (most recent call last):
+  File "d:\My Projects\Customer Segmentation System\main.py", line 111, in __init__
+    self.bundle = joblib.load(path)
+                  ^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZaBir HaSan\Python 3.12.10\Lib\site-packages\joblib\numpy_pickle.py", line 741, in load
+    with open(filename, "rb") as f:
+         ^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ZaBir HaSan\\Desktop\\Customer Segmentation System\\models\\K-Means_20261210_210951_842288.joblib'
+2026-12-13 14:13:46,714 Error
+Traceback (most recent call last):
+  File "d:\My Projects\Customer Segmentation System\main.py", line 111, in __init__
+    self.bundle = joblib.load(path)
+                  ^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZaBir HaSan\Python 3.12.10\Lib\site-packages\joblib\numpy_pickle.py", line 741, in load
+    with open(filename, "rb") as f:
+         ^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ZaBir HaSan\\Desktop\\Customer Segmentation System\\models\\K-Means_20261210_210951_842288.joblib'
+2026-12-13 14:14:28,887 Error
+Traceback (most recent call last):
+  File "d:\My Projects\Customer Segmentation System\main.py", line 111, in __init__
+    self.bundle = joblib.load(path)
+                  ^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZaBir HaSan\Python 3.12.10\Lib\site-packages\joblib\numpy_pickle.py", line 741, in load
+    with open(filename, "rb") as f:
+         ^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ZaBir HaSan\\Desktop\\Customer Segmentation System\\models\\K-Means_20261210_210951_842288.joblib'
